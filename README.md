@@ -1,0 +1,2 @@
+# CheckCodeLector
+Lector simple qr
